@@ -24,8 +24,8 @@ cv: "/cv/"
   - Researching red teaming techniques such as adversarial prompts and jail breaks to penetrate actual LLM services, targeting LLMs
 {{< /entry >}}
 
-{{< entry date="Oct 2026 – Present" title="Researcher&Engineer" org="[**STEALIEN**](https://stealien.com/)" >}}
-- NDA
+{{< entry date="Oct 2026 – Present" title="Applied AI Engineer" org="[**STEALIEN**](https://stealien.com/)" >}}
+- Core System Architecture design and development
 {{< /entry >}}
 
 {{< entry date="Nov 2025 – May 2026" title="ML Engineer" org="[**Microsoft Singapore**](https://local.microsoft.com/communities/asia-pacific/singapore/) (Outsourcing)" >}}
